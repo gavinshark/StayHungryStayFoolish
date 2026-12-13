@@ -1,4 +1,4 @@
 interface:
   display_name: "市场调研文档撰写"
-  short_description: "用五章结构、六段实践卡和来源 Gate 撰写可追溯的技术调研与选型文档"
-  default_prompt: "Use $market-research-doc to clarify the decision, confirm the source list, then draft the five-chapter market-research document."
+  short_description: "按五章撰写技术调研与选型文档，交付 Markdown 和离线 HTML"
+  default_prompt: "Use $market-research-doc to research this technology direction, write the five-chapter Markdown report first, then generate a standalone offline HTML file with images embedded as Base64 data URIs."
