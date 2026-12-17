@@ -1,0 +1,7 @@
+{
+  "baseImage": "stayhungrystayfoolish-orca-codex:base",
+  "authImage": "stayhungrystayfoolish-orca-codex:auth",
+  "repoUrl": "https://github.com/gavinshark/StayHungryStayFoolish.git",
+  "repoRef": "master",
+  "projectRoot": "/workspace/StayHungryStayFoolish"
+}
