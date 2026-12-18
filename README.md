@@ -55,6 +55,8 @@
 - Python
 	- addTimestampWatermarktoImgs(Python)
 - Web
+    - [Hello World (React and Vite)](Program/Web/hello-world/)
+      - From `Program/Web/hello-world`, run `npm ci` and `npm run dev`, then open the URL Vite prints.
     - [俄罗斯方块（浏览器游戏）](Program/Web/orbital-blocks/)
 	
 3. Topic
